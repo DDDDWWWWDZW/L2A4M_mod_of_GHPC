@@ -30,6 +30,7 @@ sub-folder. Everything the mod needs â€” model, textures, tables, CITV display â
 - KEW-A1 / DM43/ DM53  AP
 - Armor data and armor damage model adapted for the L2A4M
 - Gen-3 gunner thermals
+- CITV:Press B to enter the CITV view. The key can be changed in the configuration file. While using the CITV, press N by default to toggle between thermal and daylight views.
 <img width="1011" height="562" alt="dc0f6991bb20b7636bcce208c8fb26b0" src="https://github.com/user-attachments/assets/83bd9d9e-8bd4-4753-85e7-1eb546ed1dc8" />
 
 
